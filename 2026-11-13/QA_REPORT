@@ -1,0 +1,50 @@
+1) DataHut_SI_Spar_PriceExtractions_20261113.CSV
+-------------------------------------------------
+- Data count mismatch
+-- Suspicious quantity/unit values found in 3 records. The grammage_unit is incorrectly recorded as g instead of kg.
+- Row 731 | URL: https://online.spar.si/p/nadomestek-kave-z-okusom-po-kakavu-calmrooty-62g-681408 | Quantity: 0.062 | Actual unit: g | Expected unit: kg
+- Row 6802 | URL: https://online.spar.si/p/instant-ocvrti-riz-vegetarijanski-mama-80g-683913 | Quantity: 0.08 | Actual unit: g | Expected unit: kg
+- Row 8904 | URL: https://online.spar.si/p/testenine-fusilli-feelingok-220g-679091 | Quantity: 0.22 | Actual unit: g | Expected unit: kg
+
+2) DataHut_AT_Spar_PriceExtractions_20261113.CSV
+-------------------------------------------------
+- data count mismatch
+-- Whitespace issue found in 1 column.
+- Row 23634 | URL: https://www.spar.at/produktwelt/vorarlberg-milch-laendle-halbfettmilch-laenger-frisch-1-5-fett-p2020006312547  | Column: breadcrumb
+
+Unescaped pipe (|) characters found in 2 columns.
+- product_name – 10 records.
+  - Row 7673 | URL: https://www.spar.at/produktwelt/isana-cleanser-aha-pha-peeling-125ml-p2020006024686 
+- site_shown_uom – 9 records.
+  - Row 18548 | URL: https://www.spar.at/produktwelt/mehrzweckschrauben-4x40-150stk-p2020005763197 
+
+3) DataHut_AT_Dm_PriceExtractions_20261113.CSV
+-----------------------------------------------
+- data count mismatch
+-- Whitespace issue found in 1 column.
+
+- Row 244 | URL: https://www.dm.at/p/d/3146833/dmbio-kraeutertee-deine-innere-ruhe-mit-kamille-minze-lavendel-und-ashwagandha-20-x-1-8g  | Column: product_name
+
+4) DataHut_AT_Billa_PriceExtractions_20261113.CSV
+--------------------------------------------------
+-- All three price fields (selling_price, regular_price, and promotion_price) have identical values for 2 records, even though the promotion_description is marked as AKTION.
+- Row 3544 | URL: https://shop.billa.at/produkte/argeta-jagdaufstrich-00462735 | Price: 1.69
+- Row 3666 | URL: https://shop.billa.at/produkte/argeta-thunfisch-mit-getrockneten-tomaten-aufstrich-00472274 | Price: 1.69
+
+5) machinerytrader_2026_11_13.csv
+----------------------------------
+- Data count mismatch
+- 38 required columns are missing.
+11 extra columns are present in the file.
+-- Unescaped pipe (|) characters found in the description column for 34 records.
+- Row 27 | URL: https://www.machinerytrader.com/listing/for-sale/259003661/2024-vermeer-navigator-d24x40-series-iii-directional-drills
+
+6) data.json
+---------------
+- Data count mismatch
+- invalid phone values found in the management_companies collection under the phone field. 
+- Project Number: 2595 | Invalid Phone: 800 Nakheel
+- English names found in project_name_ar for 41 records. Examples: project numbers 2968 (99 Park Place) and 3338 (Olivo Park Residences By Evera).
+
+
+

@@ -1,0 +1,84 @@
+1) DataHut_SI_Spar_PriceExtractions_20261116.CSV
+--------------------------------------------------
+- Data count mismatch
+- Unexpected empty columns : ['percentage_discount']
+-- Promotional dates are missing in the file for 5 records, although  dates are available on the website.
+- Row 2300 | URL: https://online.spar.si/p/ploscica-slana-karamela-corny-big-40g-625469 
+- Row 2302 | URL: https://online.spar.si/p/zitna-ploscica-lesnik-corny-big-schwartau-50g-182786 
+- Row 2303 | URL: https://online.spar.si/p/musli-ploscica-cokolada-in-banana-corny-big-schwartau-50g-224247 
+- Row 2304 | URL: https://online.spar.si/p/zitna-ploscica-milk-classic-corny-big-40g-529125 
+- Row 2305 | URL: https://online.spar.si/p/zitna-ploscica-z-mlecno-cokolado-corny-big-schwartau-50g-182790 
+-- The grammage_unit is incorrectly recorded as g instead of kg.
+- Row 738 | URL: https://online.spar.si/p/nadomestek-kave-z-okusom-po-kakavu-calmrooty-62g-681408 | Quantity: 0.062 | Actual unit: g | Expected unit: kg
+- Row 6713 | URL: https://online.spar.si/p/instant-ocvrti-riz-vegetarijanski-mama-80g-683913 | Quantity: 0.08 | Actual unit: g | Expected unit: kg
+- Row 8594 | URL: https://online.spar.si/p/testenine-fusilli-feelingok-220g-679091 | Quantity: 0.22 | Actual unit: g | Expected unit: kg
+
+2) DataHut_SI_Dm_PriceExtractions_20261116.CSV
+-----------------------------------------------------
+- Data count mismatch
+- Whitespace issues found in 2 columns.
+- Row 450 | URL: https://www.dm.si/p/d/1321849/essence-maskara-i-love-extreme-volume | Column: product_name
+- Row 26 | URL: https://www.dm.si/p/d/1715572/babylove-naravna-mineralna-voda-brez-ogljikovega-dioksida | Column: breadcrumb
+
+
+3) DataHut_AT_Spar_PriceExtractions_20261116.CSV
+-----------------------------------------------------
+- Data count mismatch
+- Whitespace issue found in 1 column.
+Row 24493 | URL: https://www.spar.at/produktwelt/vorarlberg-milch-laendle-halbfettmilch-laenger-frisch-1-5-fett-p2020006312547 | Column: breadcrumb
+- Unescaped pipe (|) characters found in 2 columns.
+- product_name – 10 records.
+  - Row 8771 | URL: https://www.spar.at/produktwelt/isana-cleanser-aha-pha-peeling-125ml-p2020006024686
+- site_shown_uom – 9 records.
+  - Row 17932 | URL: https://www.spar.at/produktwelt/mehrzweckschrauben-4x40-150stk-p2020005763197
+
+  4) DataHut_UK_Tesco_FullDump_20261113.CSV
+  --------------------------------------------
+  - Expected empty but not empty: ['brand', 'price_was', 'promotion_price', 'variants', 'barcode', 'color', 'size', 'recycling_information', 'netweight']
+Unexpected empty columns     : ['producthierarchy_level5', 'price_valid_from', 'grape_variety']
+Whitespace issues found in 3 columns.
+- Row 77799 | URL: https://www.tesco.com/shop/en-GB/products/380422702  | Column: product_description
+- Row 741 | URL: https://www.tesco.com/shop/en-GB/products/317532663  | Column: nutritional_information
+- Row 75551 | URL: https://www.tesco.com/shop/en-GB/products/380422630  | Column: ingredients
+-- Product quantity/pack-size values are incorrectly mapped to producthierarchy_level5 instead of being included in producthierarchy_level4.
+- Row 77132 | URL: https://www.tesco.com/shop/en-GB/products/380263509 | Value: 400ml x4
+- Row 77389 | URL: https://www.tesco.com/shop/en-GB/products/380263602 | Value: 400ml x6
+- Row 77446 | URL: https://www.tesco.com/shop/en-GB/products/380263648 | Value: 400mlx12
+-- Invalid grammage_quantity values found in 2 records. The values are incorrectly extracted from product names instead of representing the actual product quantity.
+- Row 10756 | URL: https://www.tesco.com/shop/en-GB/products/326283672 | Incorrect quantity: 6501 | Unit: l
+- Row 24306 | URL: https://www.tesco.com/shop/en-GB/products/325980222 | Incorrect quantity: 3620 | Unit: l
+
+5) DataHut_UK_Lidl_FullDump_20261113.CSV
+-------------------------------------------
+- Price are in float type
+- Unexpected empty columns: ['producthierarchy_level5', 'promotion_valid_upto']
+-- Whitespace issue found in 1 column.
+- Row 436 | URL: https://www.lidl.co.uk/p/lighthouse-bay-hot-smoked-salmon-assorted/p10006480  | Column: product_description
+
+6) DataHut_UK_Asda_FullDump_20261116.CSV
+-----------------------------------------
+- Price are in float type
+-- Unescaped pipe (|) characters found in the product_name column for 25 records.
+- Row 614 | URL: https://www.asda.com/groceries/product/electric-toothbrushes-heads/oral-b-io-2-electric-toothbrush-1-brush-head/9236527 
+
+7) bayut_bah_2026_11_03.json
+-----------------------------
+- Data count mismatch
+
+8) DataHut_UK_Morrisons_FullDump_20261116.CSV
+----------------------------------------------
+- Data count mismatch
+- Price are in float type
+- Expected empty but not empty: ['preparationinstructions', 'image_url_1', 'image_url_2', 'image_url_3', 'image_url_4', 'image_url_5', 'image_url_6']
+- Whitespace issues found in 2 columns.
+- Row 16645 | URL: https://groceries.morrisons.com/products/budweiser-budvar-original-lager-4x440ml/114011306 | Column: brand
+- Row 23421 | URL: https://groceries.morrisons.com/products/domestos-power-5-toilet-rimblocks-ocean-3-pack/116381036 | Column: promotion_description
+
+9) aqarmap_egp_2026_11_03.json
+--------------------------------
+- Whitespace issues found in 5 fields.
+- Row 1412 | URL: https://aqarmap.com.eg/en/listing/7305443-for-sale-alexandria-al-agamy-shataa-el-nakheel/ | Fields: broker_display_name, broker
+- Row 12 | URL: https://aqarmap.com.eg/en/listing/7063937-for-rent-port-said-kmbwnd-fy-bwr-s-yd-porto-said-compound-amer-group/ | Field: title
+- Row 6 | URL: https://aqarmap.com.eg/en/listing/7066633-for-rent-north-coast-resorts-la-vista-bay/ | Field: description
+- Row 173 | URL: https://aqarmap.com.eg/en/listing/7163022-for-sale-cairo-ljyz-shareaa-morad%20%20charel%20degol/ | Field: location
+- 'depth', 'seller_role', 'listing_type' fields are also empty
