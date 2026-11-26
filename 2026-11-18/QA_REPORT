@@ -1,0 +1,99 @@
+1) data.json
+--------------
+- Data count mismatch
+-- 21 inspections are older than 4 weeks from the file date.
+- Project 2923 | Inspection date: 20/10/2026
+- Project 3783 | Inspection date: 20/10/2026
+-- English names found in project_name_ar for 41 records. Examples: project numbers 2968 (99 Park Place) and 3338 (Olivo Park Residences By Evera).
+
+2) DataHut_UK_Lidl_FullDump_20261117.CSV
+------------------------------------------
+- Data count mismatch
+- Unexpected empty columns: ['producthierarchy_level5', 'promotion_valid_upto']
+- Whitespace issue found in 1 column.
+Row 415 | URL: https://www.lidl.co.uk/p/w5-furniture-polish-assorted/p10006189 | Column: product_description
+- breadcrumb is missing for 1 record.
+Row 470 | URL: https://www.lidl.co.uk/p/lick-e-lix-salmon/p11672450
+
+3) DataHut_UK_Tesco_FullDump_20261117.CSV
+-------------------------------------------
+- Data count mismatch
+-- Whitespace issues found in 3 columns.
+- Row 68802 | URL: https://www.tesco.com/shop/en-GB/products/380422702  | Column: product_description
+- Row 289 | URL: https://www.tesco.com/shop/en-GB/products/317532663  | Column: nutritional_information
+- Row 66760 | URL: https://www.tesco.com/shop/en-GB/products/380422630  | Column: ingredients
+
+instock is missing for 3 records.
+- Row 278143 | URL: https://www.tesco.com/shop/en-GB/products/326462815 
+- Row 278146 | URL: https://www.tesco.com/shop/en-GB/products/326462817 
+- Row 278458 | URL: https://www.tesco.com/shop/en-GB/products/326311839 
+
+breadcrumb is empty for 78 products.
+Examples:
+- Row 68810 | URL: https://www.tesco.com/shop/en-GB/products/326313916 
+- Row 81808 | URL: https://www.tesco.com/shop/en-GB/products/326590671 
+- Row 109362 | URL: https://www.tesco.com/shop/en-GB/products/325628165 
+
+Invalid grammage_quantity values found in these records. The values contain unit symbols (kg) and multiplication by zero (x 0).
+- URL: https://www.tesco.com/shop/en-GB/products/326746838  | Value: 4.5kg x 0
+- URL: https://www.tesco.com/shop/en-GB/products/326746924  | Value: 0.22kg x 0
+- URL: https://www.tesco.com/shop/en-GB/products/326747417  | Value: 5kg x 0
+
+Product quantity/pack-size values are incorrectly mapped to producthierarchy_level5 instead of being included in producthierarchy_level4.
+- Row 15794 | URL: https://www.tesco.com/shop/en-GB/products/325107514  | Value: 9-36kg (Cosatto Carnival)
+- Row 16086 | URL: https://www.tesco.com/shop/en-GB/products/325107559  | Value: 9 - 36kg (Dragon Kingdom)
+
+promotion_valid_upto date mismatch found . The dates in the file do not match the website.
+- Row 78259 | URL: https://www.tesco.com/shop/en-GB/products/325838286  | File: 01/01/2027 | Website: 31/12/2026
+- Row 86517 | URL: https://www.tesco.com/shop/en-GB/products/326429984  | File: 01/01/2027 | Website: 30/12/2026
+
+Invalid grammage_quantity and grammage_unit
+eg: Row 354951 | URL: https://www.tesco.com/shop/en-GB/products/325160830  | Quantity: 808050 | Unit: l
+
+Invalid grammage_quantity values found. The values appear to be barcode/identification numbers rather than actual product quantities.
+- Row 272802 | URL: https://www.tesco.com/shop/en-GB/products/326310453  | Invalid quantity: 9001969642
+- Row 270984 | URL: https://www.tesco.com/shop/en-GB/products/326309700  | Invalid quantity: 482220960083
+
+Extra text (Pack size: NoneSNGL) is appended to the description field, but it is not present on the website.
+- Row 160 | URL: https://www.tesco.com/shop/en-GB/products/330775178 
+
+Incomplete product_description found for 1 record.
+- Row 173 | URL: https://www.tesco.com/shop/en-GB/products/260592695 
+
+Invalid site_shown_uom found. The file contains 40g ℮, whereas the website displays 40 g.
+- Row 82 | URL: https://www.tesco.com/shop/en-GB/products/311217127 
+Expected empty but not empty: ['brand', 'price_was', 'promotion_price', 'variants', 'barcode', 'color', 'size', 'recycling_information']
+Unexpected empty columns     : ['producthierarchy_level5', 'promotion_valid_from', 'price_valid_from', 'grape_variety']
+
+
+4) DataHut_AU_Coles_FullDump_20261118.CSV
+------------------------------------------
+- Data count mismatch
+- - Duplicate records were found in the dataset
+Total records: 848,756
+Total duplicate records: 30,474
+Duplicate unique_id count: 819,793
+Duplicate pdp_url count: 819,793
+
+-- Whitespace issues found in 5 columns across the dataset of 848,756 records and 126 columns.
+- Row 19982 | URL: https://www.coles.com.au/product/queen-finest-natural-peppermint-extract-50ml-4358902 | Column: product_description
+- Row 52340 | URL: https://www.coles.com.au/product/coles-multicoloured-9piece-happy-birthday-candle-set-9-pack-7643687 | Column: instructions
+- Row 182812 | URL: https://www.coles.com.au/product/coles-finest-slow-cooked-pork-rib-rack-roast-approx.-1kg-2026559 | Column: preparationinstructions
+- Row 157498 | URL: https://www.coles.com.au/product/gourmet-beef-chevups-original-400g-5175690 | Column: instructionforuse
+- Row 155100 | URL: https://www.coles.com.au/product/whole-earth-blue-agave-sweetner-raw-330g-6576449 | Column: ingredients
+-- Expected empty but not empty: ['regular_price', 'barcode', 'producthierarchy_level4', 'producthierarchy_level5']
+Unexpected empty columns     : ['file_name_1', 'features', 'suitable_for', 'environmental']
+-- file contain store name not in the requirement
+Coles Bendigo
+Coles Gawler
+Coles Churchill Centre
+Coles Bunbury Centrepoint
+Coles Bassendean
+
+5) bayut_abudhabi_properties_buy_commercial_2026_11_18.json
+------------------------------------------------------------
+- Data count mismatch
+- touchedAt value mismatch found.
+- File value: 1794814495.360173
+- API value: 1794814495.36017
+"listing_url": "https://www.bayut.com/property/details-17015123.html "

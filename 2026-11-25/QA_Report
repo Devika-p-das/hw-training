@@ -1,0 +1,129 @@
+1) bayut_abudhabi_properties_buy_residential_2026_11_25.json
+-------------------------------------------------------------
+- Data count mismatch
+- Multiple mismatches found between the file and API values:
+1. updatedAt: File – 1795414673 | API – 1795505317
+2. touchedAt: File – 1795483396.090202 | API – 1795505326.30156
+3. score: File – 75 | API – 58
+4. score_l1: File – 75 | API – 58
+5. indyScore: File – 314 | API – 311
+6. indyScore_l1: File – 313 | API – 310
+7. indyScore_l2: File – 313 | API – 310
+8. indyScore_l3: File – 313 | API – 310
+9. state: File – active | API – rejected
+"listing_url": "https://www.bayut.com/property/details-17262109.html"
+
+2) bayut_abudhabi_properties_buy_commercial_2026_11_25.json
+--------------------------------------------------------------
+- Data count mismatch
+- Differences found between the file and API values:
+1. touchedAt: File – 1795181331.560913 | API – 1795181331.56091 (minor precision difference).
+Minor floating-point precision differences:
+2. area: File – 23225.760000000002 | API – 23225.76
+3. coverPhoto.nimaScore: File – 5.949867354958386 | API – 5.94986735495839
+4. verification.updatedAt: File – 1793089006.149778 | API – 1793089006.14978
+"https://www.bayut.com/property/details-16995845.html"
+
+3) bayut_dubai_properties_buy_commercial_2026_11_25.json
+----------------------------------------------------------
+- Data count mismatch
+- Minor floating-point precision differences:
+- touchedAt: File 1795384072.238003 | API 1795384072.238
+- coverPhoto.nimaScore: File 5.998296908255991 | API 5.99829690825599
+- photos[0].nimaScore: File 5.998296908255991 | API 5.99829690825599
+- photos[1].nimaScore: File 5.999995275238133 | API 5.99999527523813
+- verification.updatedAt: File 1784815130.346914 | API 1784815130.34691
+link: https://www.bayut.com/property/details-15923627.html 
+
+4) bayut_dubai_properties_buy_residential_2026_11_25.json
+--------------------------------------------------------------
+- Data count mismatch
+- Mismatches in Values Found:
+1. state: API – rejected | File – active
+2. slug: API – details_17262109 | File – testingg-17262109
+3. updatedAt: API – 1795505317 | File – 1795414673
+4. touchedAt: API – 1795505326.30156 | File – 1795483396.090202
+5. score: API – 58 | File – 75
+6. score_l1: API – 58 | File – 75
+7. coverPhoto.nimaScore: API – 6.21213211681025 | File – 6.2121321168102455
+8. photos[0].nimaScore: API – 6.21213211681025 | File – 6.2121321168102455
+9. active: API – false | File – true
+10. indyScore: API – 311 | File – 314
+11. indyScore_l1: API – 310 | File – 313
+12. indyScore_l2: API – 310 | File – 313
+13. indyScore_l3: API – 310 | File – 313
+"listing_url": "https://www.bayut.com/property/details-17262109.html "
+
+5) bayut_dubai_properties_rent_residential_2026_11_25.json
+------------------------------------------------------------
+- Data count mismatch
+- Mismatches in Values Found:
+1. updatedAt: API – 1795588413 | File – 1795437112
+2. touchedAt: API – 1795590677.77331 | File – 1795439630.175895
+3. area: API – 33.4450944 | File – 32.516064
+4. coverPhoto.nimaScore: API – 9.76958337173625 | File – 9.769583371736246
+5. verification.updatedAt: API – 1793436629.98569 | File – 1793436629.985691
+6. indyScore: API – 347 | File – 363
+7. indyScore_l1: API – 347 | File – 363
+8. indyScore_l2: API – 284 | File – 297
+9. indyScore_l3: API – 284 | File – 297
+"listing_url": "https://www.bayut.com/property/details-17043885.html"
+
+6) DataHut_IT_Eurospin_PriceExtractions_20261125.CSV
+---------------------------------------------------------
+- Data count mismatch
+- 104885 duplicates found in unique_id and pdp_url
+
+7) DataHut_SI_Dm_FullDump_20261126.CSV
+---------------------------------------
+- Data count mismatch
+Whitespace issues found in 4 columns across 4 records (584 double-space issues and 3 tab issues).
+- Excel Row 3 | Column: breadcrumb | URL: https://www.dm.si/p/d/1691425/pampers-vlazni-robcki-sensitive-xxl-paki 
+- Excel Row 9 | Column: preparationinstructions | URL: https://www.dm.si/p/d/1473934/aptamil-zacetno-mleko-za-dojencke-pronut 
+- Excel Row 201 | Column: country_of_origin | URL: https://www.dm.si/p/d/3161639/mivolis-zeliscni-caj-s-koprivo-ingverjem 
+- Excel Row 483 | Column: labelling | URL: https://www.dm.si/p/d/1586991/dmbio-bio-napitek-na-osnovi-fermentirane 
+
+Unescaped pipe (|) characters found in 2 columns across 85 records.
+- Excel Row 7575 | Column: instructionforuse | URL: https://www.dm.si/p/d/3103206/rimmel-london-tekoci-osvetljevalec-multi 
+- Excel Row 58 | Column: ingredients | URL: https://www.dm.si/p/d/1639872/balea-med-gel-za-tusiranje-ultra-sensiti 
+
+8)  DataHut_AT_Action_FullDump_20261124.CSV
+--------------------------------------------
+- Whitespace issue found in 1 column (special_information).
+- Excel Row 71 | URL: https://www.action.com/de-at/p/3221599/rotierende-autowaschburste/  | Column: special_information
+
+promotion_description is missing in 2 records, although percentage_discount is available.
+- Excel Row 951 | URL: https://www.action.com/de-at/p/3208222/banknoten-aus-schokolade/ 
+- Excel Row 954 | URL: https://www.action.com/de-at/p/3208221/schokomunzen/ 
+
+price_was is missing in 3 records, although promotion_description and regular_price are available.
+- Excel Row 1910 | URL: https://www.action.com/de-at/p/3207925/weihnachtsgeschenkpapier/ 
+- Excel Row 1912 | URL: https://www.action.com/de-at/p/2548472/weihnachtliches-geschenkpapier/ 
+- Excel Row 1922 | URL: https://www.action.com/de-at/p/3002396/weihnachtsgeschenkpapier/ 
+
+9) DataHut_HU_Lidl_FullDump_20261125.csv
+-----------------------------------------
+- Data count : 401
+
+- empty columns:  ['store_name', 'store_addressline1', 'store_addressline2', 'store_suburb', 'store_state', 'store_postcode', 'store_addressid', 'brand_type', 'drained_weight', 'producthierarchy_level5', 'producthierarchy_level6', 'producthierarchy_level7', 'promotion_type', 'promotion_description', 'package_sizeof_sellingprice', 'per_unit_sizedescription', 'multi_buy_item_count',
+ 'multi_buy_items_price_total', 'variants', 'instructions', 'storage_instructions', 'preparationinstructions', 'instructionforuse', 'allergens', 'age_of_the_product', 'flavour', 'nutritions', 'nutritional_information', 'vitamins', 'labelling', 'grade', 'region', 'packaging', 'receipies', 'processed_food', 'barcode', 'frozen', 'chilled', 'organictype', 'cooking_part', 'handmade', 
+ 'max_heating_temperature', 'special_information', 'label_information', 'dimensions', 'special_nutrition_purpose', 'feeding_recommendation', 'warranty', 'color', 'model_number', 'material', 'usp', 'dosage_recommendation', 'tasting_note', 'food_preservation', 'size', 'rating', 'review', 'file_name_1', 'file_name_2', 'image_url_2', 'file_name_3', 'image_url_3', 'file_name_4', 'image_url_4', 'file_name_5', 'image_url_5', 'file_name_6', 
+ 'image_url_6', 'competitor_product_key', 'fit_guide', 'occasion', 'material_composition', 'style', 'care_instructions', 'heel_type', 'heel_height', 'upc', 'features', 'dietary_lifestyle', 'manufacturer_address', 'importer_address', 'distributor_address', 'vinification_details',
+ 'recycling_information', 'return_address', 'alchol_by_volume', 'beer_deg', 'netcontent', 'netweight', 'ingredients', 'random_weight_flag', 'promo_limit', 'multibuy_items_pricesingle', 'perfect_match', 'servings_per_pack', 'warning', 'suitable_for', 'standard_drinks', 'environmental', 'grape_variety', 'retail_limit']
+ 
+ - Instock is false for all products
+ - currency - HUF
+ 
+ - grammage_quantity is 0 in 9 records, which is an invalid zero quantity.
+-  URL: https://www.lidl.hu/p/queen-margot-3-eves-skot-whisky/p11001883
+-  URL: https://www.lidl.hu/p/villanyi-cabernet-franc/p11257626
+
+promotion_description is missing in 111 records, although percentage_discount is available.
+- Excel Row 4 | URL: https://www.lidl.hu/p/dulano-reggeli-sertesvagdalt/p11000153
+- Excel Row 8 | URL: https://www.lidl.hu/p/sweet-corner-gumicukor/p11001076
+- Excel Row 11 | URL: https://www.lidl.hu/p/sweet-corner-gumicukor/p11001338
+- Excel Row 14 | URL: https://www.lidl.hu/p/golden-sun-basmati-rizs/p11001694
+- Excel Row 18 | URL: https://www.lidl.hu/p/queen-margot-3-eves-skot-whisky/p11001883
+
+- site shown uom missing for 40 rows
+eg: https://www.lidl.hu/p/mikulasvirag/p11002501

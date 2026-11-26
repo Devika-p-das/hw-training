@@ -1,0 +1,60 @@
+1) DataHut_AT_Dm_FullDump_20261119.CSV
+-----------------------------------------
+- Data count mismatch
+Whitespace issues found in 10 columns across 17,294 records and 132 columns.
+- Row 120 | URL: https://www.dm.at/p/d/3153618/dmbio-kraeutertee-lose-brennnessel  | Column: product_name
+- Row 1250 | URL: https://www.dm.at/p/d/1712325/reell-e-toenungsshampoo-10-11-silbergrau  | Column: variants
+- Row 4 | URL: https://www.dm.at/p/d/1558087/babylove-reinigungs-wattepads-vorteilspack-4x60-st  | Column: product_description
+- Row 87 | URL: https://www.dm.at/p/d/1888537/dettol-allzwecktuecher-granatapfel-und-limette  | Column: storage_instructions
+- Row 49 | URL: https://www.dm.at/p/d/1617230/hipp-anfangsmilch-pre-combiotik-von-geburt-an  | Column: preparationinstructions
+- Row 231 | URL: https://www.dm.at/p/d/3162823/dmbio-veganes-no-chicken-curry  | Column: country_of_origin
+- Row 1611 | URL: https://www.dm.at/p/d/3134117/dmbio-babysnack-mehrkornsterne-pastinake-und-rote-bete  | Column: labelling
+- Row 965 | URL: https://www.dm.at/p/d/3143709/dresdner-essenz-geschenkset-herzenswaerme r | Column: label_information
+- Row 133 | URL: https://www.dm.at/p/d/3144507/ebelin-geschenkset-fee  | Column: material
+- Row 11 | URL: https://www.dm.at/p/d/2972181/zirkulin-propolis-husten-bonbons  | Column: warning
+Expected empty but not empty: ['barcode', 'retail_limit']
+Unexpected empty columns     : ['producthierarchy_level5', 'file_name_1', 'file_name_2', 'file_name_3', 'file_name_4', 'file_name_5', 'file_name_6']
+
+2) DataHut_CH_Denner_FullDump_20261119.CSV
+------------------------------------------
+- Data count mismatch
+promotion_price is missing 
+- Row 420 | URL: https://www.denner.ch/de/aktionen/romane-dole-du-valais-aoc~p1026851?variant=e91dca26-545c-478c-b4af-6bdb8f6d1ee1  | percentage_discount: 24.0 | promotion_description: 24% 
+
+grammage_quantity mismatch found in 3 records. 
+- Row 1430 | URL: https://www.denner.ch/de/aktionen-und-sortiment/kingsc-bio-kraeutertee-matcha~p035810
+- Website (site_shown_uom): 20 Beutel
+- File (grammage_quantity): 1 (Expected: 20)
+- File (grammage_unit): stück (Expected: btl)
+
+3) DataHut_CH_Coop_FullDump_20261119.CSV
+-----------------------------------------
+price_was is missing in records where promotion_description and regular_price are present.
+Examples:
+- Row 7 | URL: https://www.coop.ch/de/weine/alle-weine/suess-dessertweine/bordeaux-sauternes-aoc-clos-haut-peyraguey/p/6367238001  | Promotion: Online 10% ab 6 | Regular Price: 68.50 
+
+Image URL is missing in the file, although the product image is available on the website.
+- Row 35075 | URL: https://www.coop.ch/de/haushalt-tier/reinigung-putzen/schwaemme-lappen-buersten/lappen/super-clean-feglappen-vlies-2-stueck/p/6463331 
+
+4) DataHut_SI_Mercator_FullDump_20261119.CSV
+---------------------------------------------
+- Data count mismatch
+- Whitespace issue found in 1 column.
+Row 238 | URL: https://mercatoronline.si/izdelek/18712103/bio-kefir-3-2-m-m-krepko-250-g | Column: brand
+- price_was is missing although promotion_description and regular_price are present.
+- Row 56 | URL: https://mercatoronline.si/izdelek/17036731/grski-tip-jogurta-9-8-m-m-mu-athentikos-150-g  | Promotion: Za imetnike Pika kartice 20% ceneje | Regular Price: 1.19 | price_was: Missing
+
+5) DataHut_SI_Dm_FullDump_20261119.CSV
+---------------------------------------
+- Data count mismatch
+- Unexpected empty column : ['price_was', 'promotion_price']
+Whitespace issues found in 5 columns across 10,862 records and 132 columns.
+- Row 44 | URL: https://www.dm.si/p/d/1715572/babylove-naravna-mineralna-voda-brez-ogljikovega-dioksida | Column: breadcrumb
+- Row 2075 | URL: https://www.dm.si/p/d/3153630/babylove-bio-sadni-pripravek-s-sokom-pasijonke-jogurtom-in-polnozrnatimi-zitnimi-kosmici-10m | Columns: storage_instructions, country_of_origin
+- Row 167 | URL: https://www.dm.si/p/d/1462215/dmbio-bio-ovsena-zitna-kasica-po-dopolnjenem-5-mesecu | Column: preparationinstructions
+- Row 731 | URL: https://www.dm.si/p/d/1586991/dmbio-bio-napitek-na-osnovi-fermentiranega-ovsa-brez-glutena | Column: labelling
+Unescaped pipe (|) characters found in 2 columns.
+- instructionforuse: 6 records affected.
+- Row 6415 | URL: https://www.dm.si/p/d/3103206/rimmel-london-tekoci-osvetljevalec-multi-tasker-turbocharged-glow-004-chelsea-glow
+- ingredients: 81 records affected.
+- Row 62 | URL: https://www.dm.si/p/d/3123738/balea-zascita-pred-drgnjenjem-koze-v-stiku-tropical-dream

@@ -1,0 +1,63 @@
+1) autodoc_2026_11_16.csv
+-------------------------------
+- No issues found
+
+2) winparts_2026_11_15.csv
+---------------------------
+- Data count mismatch
+- Stock contain In Stock, Out of Stock
+- The reference_number contains only numeric values instead of the expected alphanumeric format.
+URL: https://www.winparts.be/motordelen-toebehoren/bobine/c612/bobine-0-221-118-322-bosch/p574412.html
+Whitespace issues found in 2 columns.
+- Row 1776 | URL: https://www.winparts.be/sensoren-elektronica/druk-sensor-inlaat-uitlaat/c1661/map-sensor/p1681411.html | Column: Brand
+- Row 80 | URL: https://www.winparts.be/motordelen-toebehoren/starter/c834/startmotor-458420-valeo/p493426.html | Column: Description
+
+3) mister_auto_2026_11_15.csv
+------------------------------
+- Invalid Net price values found in 382 records. 
+- URL: https://www.mister-auto.be/fr/rivet-a-expansion-febi-bilstein-101-100601-p/  | Net price: 0.0
+- URL: https://www.mister-auto.be/fr/rivet-a-expansion-febi-bilstein-101-100516-p/  | Net price: 0.0
+
+4) autoteiledirekt_2026_11_16.csv
+-----------------------------------
+- Issue: Spelling mismatch in "Catelogue price" vs "Catalogue price"; "Stock" is present instead of "Availablity".
+- Data count mismatch
+
+5) autoonderdelen24_2026_11_16.csv
+------------------------------------
+- Data count mismatch
+
+6) dubizzle_bah_2026_11_03.json
+---------------------------------
+- Whitespace issues found in 4 fields.
+- Row 1838 | URL: https://www.dubizzle.com.bh/en/ad/sofa-set-wooden-havy-duty-for-sale-ID105776549.html  | Fields: broker_display_name, broker
+- Row 64 | URL: https://www.dubizzle.com.bh/en/ad/bed-space-only-35-bd-ID105778584.html  | Field: title
+- Row 8 | URL: https://www.dubizzle.com.bh/en/ad/2bhk-rent-with-electricity-saar-ID105784222.html  | Field: description
+
+7) DataHut_UK_Asda_FullDump_20261117.CSV
+------------------------------------------
+- Data count mismatch
+- grammage_quantity and grammage_unit are missing for 7 products, although the product quantities are available in the product names on the website.
+- Row 6565 | URL: https://www.asda.com/groceries/product/indian-sauces-rice-sides/patak-s-indian-korma-curry-paste-pots-2-x-70g/5824978 
+- Row 8624 | URL: https://www.asda.com/groceries/product/indian-sauces-rice-sides/patak-s-indian-tikka-masala-curry-paste-pots-2-x-70g/5824976 
+- Row 9815 | URL: https://www.asda.com/groceries/product/lips/l-oreal-color-riche-satin-lipstick-berry-blush-258-pink-soft-and-ultra-hydrating/2515585 
+- prices are in float format
+- Expected empty but not empty: ['producthierarchy_level6']
+
+8) DataHut_AU_Coles_FullDump_20261118.CSV
+------------------------------------------
+- Data count mismatch
+- Whitespace issues found in 5 columns.
+- Row 676 | URL: https://www.coles.com.au/product/queen-finest-natural-peppermint-extract-50ml-4358902 | Column: product_description
+- Row 1785 | URL: https://www.coles.com.au/product/coles-multicoloured-9piece-happy-birthday-candle-set-9-pack-7643687 | Column: instructions
+- Row 6290 | URL: https://www.coles.com.au/product/coles-finest-slow-cooked-pork-rib-rack-roast-approx.-1kg-2026559 | Column: preparationinstructions
+- Row 5424 | URL: https://www.coles.com.au/product/gourmet-beef-chevups-original-400g-5175690 | Column: instructionforuse
+- Row 5335 | URL: https://www.coles.com.au/product/whole-earth-blue-agave-sweetner-raw-330g-6576449 | Column: ingredients
+
+9) DataHut_UK_Morrisons_FullDump_20261117.CSV
+-----------------------------------------------
+- Data count mismatch
+- Whitespace issue found in 1 column.
+- Row 16643 | URL: https://groceries.morrisons.com/products/old-midnight-hen-ale/113949731  | Column: brand
+- prices are float in data type
+- Expected empty but not empty: ['preparationinstructions', 'image_url_1', 'image_url_2', 'image_url_3', 'image_url_4', 'image_url_5', 'image_url_6']

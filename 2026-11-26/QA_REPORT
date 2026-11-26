@@ -1,0 +1,112 @@
+1) DataHut_CH_Migros_FullDump_20261126.CSV
+---------------------------------------------
+- Data count missmatch
+- site_shown_uom is incomplete in 1 record. The value is 0M, which appears to be an incomplete unit of measurement.
+- Excel Row 30953 | URL: https://www.migros.ch/de/product/747273800000 
+- breadcrumb is missing in 1,058 records.
+Examples:
+- Excel Row 2900 | URL: https://www.migros.ch/de/product/130324600000 
+- Excel Row 9411 | URL: https://www.migros.ch/de/product/705877200000 
+-- Double-space issues found in 2 columns across 8 records.
+- Excel Row 10960 | Column: size | URL: https://www.migros.ch/de/product/720516100012 
+- Excel Row 11910 | Column: site_shown_uom | URL: https://www.migros.ch/de/product/120912100000 
+
+Unescaped pipe (|) characters found in 2 columns across 37 records.
+- Excel Row 19200 | Column: product_description | URL: https://www.migros.ch/de/product/793410600000 
+- Excel Row 4379 | Column: preparationinstructions | URL: https://www.migros.ch/de/product/102700900000 
+
+2) DataHut_AT_Billa_FullDump_20261126.CSV
+-----------------------------------------------
+- Data count mismatch
+- image_url_1 is missing in 4 records, although the product images are available on the website.
+- Excel Row 285 | URL: https://shop.billa.at/produkte/gorgonzola-dop-00200232 
+- Excel Row 4505 | URL: https://shop.billa.at/produkte/appenzeller-extra-wuerzig-00551630 
+- Excel Row 5072 | URL: https://shop.billa.at/produkte/roquefort-aop-00614586 
+- Excel Row 5498 | URL: https://shop.billa.at/produkte/st-felicien-00663417 
+
+Missing product hierarchy values found in 8 records across different hierarchy levels, although the corresponding categories are available in the breadcrumb.
+- Excel Row 1433 | Missing: producthierarchy_level5 | URL: https://shop.billa.at/produkte/clever-hendl-filet-00340682 
+- Excel Row 10434 | Missing: producthierarchy_level3 | URL: https://shop.billa.at/produkte/hej-riegel-organic-nut-bar-salted-peanut-00874980 
+- Excel Row 10454 | Missing: producthierarchy_level3 | URL: https://shop.billa.at/produkte/hej-riegel-organic-nut-bar-chocolate-und-nuts-00875526 
+- Excel Row 10788 | Missing: producthierarchy_level5 | URL: https://shop.billa.at/produkte/hofstaedter-fair-zum-tier-hendl-filet-00885629 
+- Excel Row 11429 | Missing: producthierarchy_level3 and producthierarchy_level4 | URL: https://shop.billa.at/produkte/saint-albray-der-cremige-00903941 
+- Excel Row 11505 | Missing: producthierarchy_level5 | URL: https://shop.billa.at/produkte/clever-ciabatta-00905714 
+- Excel Row 11725 | Missing: producthierarchy_level5 | URL: https://shop.billa.at/produkte/ja-natuerlich-hendl-filet-0092568 
+
+Product hierarchy mismatches found across 10 products, with 29 mismatched hierarchy entries. The values in producthierarchy_level2 to producthierarchy_level5 do not match the corresponding breadcrumb levels. Some hierarchy fields are also missing despite values being available in the breadcrumb.
+Examples:
+- Excel Row 1431 | URL | producthierarchy_level2: File – Obst & Gemüse | Breadcrumb – Fleisch, Wurst & Fisch
+- Excel Row 6999 | URL | producthierarchy_level2: File – Obst & Gemüse | Breadcrumb – Neu im Online Shop
+- Excel Row 10432 | URL | producthierarchy_level3 is missing, while the breadcrumb contains Müsliriegel & Fruchtriegel.
+- Excel Row 11427 | URL | producthierarchy_level3 and producthierarchy_level4 are missing, while the breadcrumb contains Käse and Weichkäse.
+
+3)DataHut_SI_Dm_FullDump_20261126.CSV
+--------------------------------------
+-Data count mismatch
+emark: Unescaped pipe characters found in 2 columns across 85 records.
+- Excel Row 7622 | Column: instructionforuse | URL: https://www.dm.si/p/d/3101641/rimmel-london-tekoci-osvetljevalec-multi 
+- Excel Row 57 | Column: ingredients | URL: https://www.dm.si/p/d/1639872/balea-med-gel-za-tusiranje-ultra-sensiti 
+
+ Whitespace issues
+Remark: Whitespace issues found in 3 columns across 592 records (592 double-space issues).
+- Excel Row 3 | Column: breadcrumb | URL: https://www.dm.si/p/d/1691425/pampers-vlazni-robcki-sensitive-xxl-paki 
+- Excel Row 7 | Column: preparationinstructions | URL: https://www.dm.si/p/d/1473934/aptamil-zacetno-mleko-za-dojencke-pronut 
+- Excel Row 201 | Column: country_of_origin | URL: https://www.dm.si/p/d/3161639/mivolis-zeliscni-caj-s-koprivo-ingverjem 
+
+4)DataHut_CH_Lidl_FullDump_20261126.CSV
+-----------------------------------------
+- Data count mismatch
+Unescaped pipe (|) character found in 1 record in the product_description column.
+Example:
+- Excel Row 3358 | URL: https://www.lidl.ch/p/de-CH/jamara-rc-fahrzeug-ferrari-f1-75-oracle-re 
+
+ Double spaces found in 143 records across multiple columns, including product_name, producthierarchy_level3, breadcrumb, and product_description.
+Examples:
+- Excel Row 3728 | URL: https://sortiment.lidl.ch/de/catalog/product/view/id/20869/s/mini-pizz  | Columns: product_name, producthierarchy_level3, breadcrumb
+- Excel Row 2968 | URL: https://www.lidl.ch/p/de-CH/nouvel-kombigeraet-3-in-1-fondue-raclette-  | Column: product_description
+
+5) data.json
+-------------
+- Data count mismatch
+- English names found in project_name_ar for 41 records. Examples: project numbers 2968 (99 Park Place) and 3338 (Olivo Park Residences By Evera).
+
+
+6) bayut_uae_2026_11_26.json 
+-----------------------------
+- Data count mismatch
+- Whitespace issues found in 7 records across 8 fields, including description, floorplan_type_identifier, broker_display_name, broker, location, title, and reference_number.
+Examples:
+- Excel Row 19 | URL: https://www.bayut.com/property/details-16415397.html  | Field: description
+- Excel Row 952 | URL: https://www.bayut.com/property/details-17324111.html  | Field: floorplan_type_identifier
+- Excel Row 2428 | URL: https://www.bayut.com/property/details-17320202.html  | Fields: broker_display_name, broker
+- Excel Row 4246 | URL: https://www.bayut.com/property/details-17319669.html  | Field: location
+- Excel Row 44716 | URL: https://www.bayut.com/property/details-9121717.html  | Field: title
+- Excel Row 237228 | URL: https://www.bayut.com/property/details-7647106.html  | Field: reference_number
+
+7) aqar_ksa_2026_12.json
+--------------------------
+- Data count mismatch
+- Whitespace issues found in 6 fields: url, broker_display_name, broker, title, description, and user_id.
+Examples:
+- Excel Row 20614 | URL: https://haraj.com.sa/11188460885/للبيع_أرض_تجارية_بمخطط_الوفاء(شمال_جدة | Field: url
+- Excel Row 115 | URL: https://haraj.com.sa/11193227233/مطلوب_دور_أرضي_للإيجار___الرياض | Fields: broker_display_name, broker, user_id
+- Excel Row 17 | URL: https://haraj.com.sa/11192493273/دور_أول_للإيجار___حي_الرمال__ | Field: title
+- Excel Row 3 | URL: https://haraj.com.sa/11193272986/شقة_للايجار_مؤثثة_في_الرمال_3200_شهري_شامل_عزاب_او_عوايل | Field: description
+
+8) servicesbahrain_bah_2026_12.json
+------------------------------------
+- data count mismatch
+- Whitespace issue found in 1 record in the name field.
+Example:
+- Excel Row 9 | URL: https://services.bahrain.bh/wps/portal/RERA_en#toggle-id-1  | Field: name
+
+9) wasalt_ksa_2026_12.json
+--------------------------
+- data count mismatch
+- subcategory contain residential only
+- Whitespace issues found in 4 records across 4 fields: broker_display_name, broker, title, and description.
+Examples:
+- Excel Row 614 | URL: https://wasalt.com/en/property/sale/apartment-107-sqm-with-5-bedrooms-5922285 | Fields: broker_display_name, broker
+- Excel Row 19127 | URL: https://wasalt.com/en/project/Riyadh/-100507/222-sqm-facing-south-on-15m-width-street-5873578 | Field: title
+- Excel Row 3 | URL: https://wasalt.com/en/property/sale/apartment-21489-sqm-with-5-bedrooms-5975787 | Field: description
+

@@ -1,0 +1,27 @@
+1)dubizzle_uae_2026_11_04.json
+-------------------------------
+- Data count mismatch
+-- Whitespace issues found in 6 records across 6 fields.
+- Excel Row 11 | URL: https://sharjah.dubizzle.com/property-for-rent/commercial/showroom/2026/2/8/huge-showroom-for-rent-great-condition-12-122512/  | Column: description
+- Excel Row 456 | URL: https://dubai.dubizzle.com/property-for-rent/commercial/showroom/2026/10/26/ready-to-move-premium-location-brand-ne-2-208024/  | Column: agent_name
+- Excel Row 1007 | URL: https://uaq.dubizzle.com/property-for-rent/commercial/showroom/2026/8/21/15000-sq-ft-showroom-with-mezzanine-for-15-971657/  | Columns: broker, broker_display_name
+- Excel Row 7667 | URL: https://dubai.dubizzle.com/property-for-sale/commercial/office/2026/10/20/terrace-floor-shell-amp-core-grade-a-2-322594/  | Column: title
+- Excel Row 159008 | URL: https://abudhabi.dubizzle.com/property-for-rent/commercial/warehouse/2026/7/13/warehouse-100-sqmtrs-1076-sqft-in-mussa-3-509395/  | Column: reference_number
+
+2)qatarliving_qat_2026_11_04.json
+----------------------------------
+- Data count mismatch
+- Whitespace issues found in 3 fields across 2 records.
+- Excel Row 14141 | URL: https://qlp.qatarliving.com/en/properties/rent/residential/villa_apartment/fully_furnished_1_bedroom_standalone_villa_for_rent_in_qatar/322323  | Columns: broker_display_name, broker
+- Excel Row 18 | URL: https://qlp.qatarliving.com/en/properties/rent/residential/apartment/no_commission_1bhk_old_al_ghanim_bills_included/255059  | Column: description
+
+
+3) DataHut_DE_Action_FullDump_20261124.CSV
+---------------------------------------------
+- Data count - 6631
+- Whitespace issue found in 1 column (special_information).
+ row 64 | URL: https://www.action.com/de-de/p/3221599/rotierende-autowaschburste/ | Column: special_information
+-- price_was is missing in the promotional records, although promotion_description and regular_price are available.
+- Excel Row 16 | URL: https://www.action.com/de-de/p/3226860/philips-wiz-smarte-led-lampe/
+- Excel Row 19 | URL: https://www.action.com/de-de/p/3226859/philips-wiz-smarter-led-spot/
+- Empty columns: ['store_name', 'store_addressline1', 'store_addressline2', 'store_suburb', 'store_state', 'store_postcode', 'store_addressid', 'brand_type', 'drained_weight', 'producthierarchy_level4', 'producthierarchy_level5', 'producthierarchy_level6', 'producthierarchy_level7', 'price_was', 'promotion_price', 'promotion_type', 'percentage_discount', 'package_sizeof_sellingprice', 'per_unit_sizedescription', 'price_valid_from', 'multi_buy_item_count', 'multi_buy_items_price_total', 'variants', 'preparationinstructions', 'instructionforuse', 'country_of_origin', 'age_of_the_product', 'flavour', 'nutritions', 'nutritional_information', 'vitamins', 'labelling', 'grade', 'region', 'packaging', 'receipies', 'processed_food', 'barcode', 'frozen', 'chilled', 'organictype', 'cooking_part', 'handmade', 'max_heating_temperature', 'label_information', 'dimensions', 'special_nutrition_purpose', 'feeding_recommendation', 'warranty', 'model_number', 'usp', 'dosage_recommendation', 'food_preservation', 'file_name_1', 'file_name_2', 'file_name_3', 'file_name_4', 'file_name_5', 'file_name_6', 'competitor_product_key', 'fit_guide', 'occasion', 'material_composition', 'style', 'care_instructions', 'heel_type', 'heel_height', 'upc', 'manufacturer_address', 'importer_address', 'distributor_address', 'vinification_details', 'recycling_information', 'return_address', 'alchol_by_volume', 'beer_deg', 'netweight', 'ingredients', 'random_weight_flag', 'instock', 'promo_limit', 'multibuy_items_pricesingle', 'perfect_match', 'servings_per_pack', 'warning', 'suitable_for', 'standard_drinks', 'environmental', 'grape_variety', 'retail_limit']

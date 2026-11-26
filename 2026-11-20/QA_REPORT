@@ -1,0 +1,35 @@
+1) DataHut_AT_Billa_PriceExtractions_20261120.CSV
+---------------------------------------------------
+- All three price fields (regular_price, selling_price, and promotion_price).
+- Row 7589 | URL: https://shop.billa.at/produkte/goesser-bio-stoff-00742269
+
+2) DataHut_SI_Dm_PriceExtractions_20261120.CSV
+-------------------------------------------------
+- Data count mismatch
+-- Whitespace issues found in 2 columns across 9,936 records.
+- Row 323 | URL: https://www.dm.si/p/d/3143521/balea-beauty-expert-vlazilni-gel-za-prhanje-s-25-glicerola-in-1-betaina | Column: product_name
+- Row 5 | URL: https://www.dm.si/p/d/1715572/babylove-naravna-mineralna-voda-brez-ogljikovega-dioksida | Column: breadcrumb
+
+3) DataHut_AT_Dm_PriceExtractions_20261120.CSV
+------------------------------------------------
+- Data count mismatch
+- Whitespace issue found in 1 column.
+Row 428 | URL: https://www.dm.at/p/d/3104287/mivolis-tabletten-vitamin-b12-350 | Column: product_name
+
+4) DataHut_SI_Spar_PriceExtractions_20261120.CSV
+--------------------------------------------------
+- Data count mismatch
+- Unexpected empty columns : ['percentage_discount']
+- Both promotion_valid_from and promotion_valid_upto are missing in 2 records, although promotion_description is present.
+Examples:
+ Row 5513 | URL: https://online.spar.si/p/kajzerica-s-budget-60g-681401
+ Row 10632 | URL: https://online.spar.si/p/slani-krekerji-ribice-bobi-50g-41918
+ - Suspicious grammage_quantity and grammage_unit combinations found in 3 records. The quantities appear to be recorded in kilograms while the unit is specified as g.
+ Row 701 | URL: https://online.spar.si/p/nadomestek-kave-z-okusom-po-kakavu-calmrooty-62g-681408 | Quantity: 0.062 | Unit: g
+ Row 6684 | URL: https://online.spar.si/p/instant-ocvrti-riz-vegetarijanski-mama-80g-683913 | Quantity: 0.080 | Unit: g
+ Row 8755 | URL: https://online.spar.si/p/testenine-fusilli-feelingok-220g-679091 | Quantity: 0.220 | Unit: g
+
+ 5) DataHut_SI_Mercator_PriceExtractions_20261120.CSV
+ -------------------------------------------------------
+ - Data count mismatch
+                                                                                        
