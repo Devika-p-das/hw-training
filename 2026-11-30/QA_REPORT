@@ -1,0 +1,37 @@
+1) DataHut_DE_Action_FullDump_20261130.CSV
+-------------------------------------------
+- Whitespace issue found in 1 record in the special_information column.
+Example:
+- Excel Row 55 | URL: https://www.action.com/de-de/p/3221599/rotierende-autowaschburste/  | Column: special_information
+
+2) DataHut_AT_Action_FullDump_20261130.CSV
+-------------------------------------------
+- Data count mismatch
+- Whitespace issue found in 1 record in the special_information column.
+Example:
+- Excel Row 51 | URL: https://www.action.com/de-at/p/3221599/rotierende-autowaschburste/  | Column: special_information
+
+3) DataHut_SI_Spar_PriceExtractions_20261130.CSV
+-------------------------------------------------
+- Data count mismatch
+- Promotion price is missing in 1 record, although promotion_description, both promotion dates, regular_price, and selling_price are available.
+Example:
+- Excel Row 9195 | URL: https://online.spar.si/p/sladoled-lesnik-vegan-uros-fakuc-spar-premium-500ml-645877 
+
+Suspicious quantity/unit values found in 3 records. The grammage_quantity values appear to be in kilograms, but the corresponding grammage_unit is recorded as g.
+Examples:
+- Excel Row 676 | URL: https://online.spar.si/p/nadomestek-kave-z-okusom-po-kakavu-calmrooty-62g-681408  | Quantity: 0.062 g
+- Excel Row 6661 | URL: https://online.spar.si/p/instant-ocvrti-riz-vegetarijanski-mama-80g-683913  | Quantity: 0.080 g
+- Excel Row 8684 | URL: https://online.spar.si/p/testenine-fusilli-feelingok-220g-679091  | Quantity: 0.220 g
+
+4) DataHut_SI_Dm_PriceExtractions_20261130.CSV
+------------------------------------------------
+- Data count mismatch
+- Whitespace issues found in 2 records across 2 columns: product_name and breadcrumb.
+Examples:
+- Excel Row 208 | URL: https://www.dm.si/p/d/1341689/balea-med-gel-za-tusiranje-in-sampon-za-lase-2-v-1-ultra-sensitive | Column: product_name
+- Excel Row 4 | URL: https://www.dm.si/p/d/3135965/babylove-naravna-mineralna-voda-brez-ogljikovega-dioksida-6-1-l | Column: breadcrumb
+
+5) DataHut_SI_Mercator_PriceExtractions_20261130.CSV
+----------------------------------------------------
+- Data count mismatch

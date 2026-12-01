@@ -1,0 +1,33 @@
+1) DataHut_AT_Billa_PriceExtractions_20261130.CSV
+--------------------------------------------------
+- regular_price, selling_price, and promotion_price are equal in 7 records.
+Examples:
+- Excel Row 612 | URL: https://shop.billa.at/produkte/ja-natuerlich-eierspaetzle-00261892 | All three prices: 2.79
+- Excel Row 7818 | URL: https://shop.billa.at/produkte/goesser-bio-stoff-00742269 | All three prices: 1.35
+
+2) DataHut_AT_Dm_PriceExtractions_20261201.CSV
+-----------------------------------------------
+- Data count mismatch
+- Whitespace issue found in 1 record in the product_name column.
+Example:
+- Excel Row 306 | URL: https://www.dm.at/p/d/3153618/dmbio-kraeutertee-lose-brennnessel | Column: product_name
+
+3) DataHut_SI_Spar_PriceExtractions_20261201.CSV
+--------------------------------------------------
+- Data count mismatch
+- Suspicious quantity/unit values found in 4 records. The grammage_quantity values appear to be in kilograms, but the corresponding grammage_unit is recorded as g.
+Examples:
+- Excel Row 698 | URL: https://online.spar.si/p/nadomestek-kave-z-okusom-po-kakavu-calmrooty-62g-681408 | Quantity: 0.062 g
+- Excel Row 5409 | URL: https://online.spar.si/p/rustikalni-kruh-z-brusnicami-340g-684693 | Quantity: 0.340 g
+- Excel Row 6721 | URL: https://online.spar.si/p/instant-ocvrti-riz-vegetarijanski-mama-80g-683913 | Quantity: 0.080 g
+- Excel Row 8760 | URL: https://online.spar.si/p/testenine-fusilli-feelingok-220g-679091 | Quantity: 0.220 g
+
+4) DataHut_SI_Mercator_PriceExtractions_20261201.CSV
+-------------------------------------------------------
+- Data count mismatch
+
+5) DataHut_CH_Lidl_PriceExtractions_20261201.CSV
+----------------------------------------------------
+Whitespace issues found in 1 record across 2 columns: product_name and breadcrumb.
+Example:
+- Excel Row 3864 | URL: https://sortiment.lidl.ch/de/catalog/product/view/id/20869/s/mini-pizza-pancetta-provola-und-zwiebel-1015165/category/54/ | Columns: product_name, breadcrumb

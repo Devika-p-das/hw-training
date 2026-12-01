@@ -1,0 +1,76 @@
+1) DataHut_AT_Billa_PriceExtractions_20261127.CSV
+---------------------------------------------------
+regular_price, selling_price, and promotion_price are equal in the matching records.
+Examples:
+- Excel Row 584 | URL: https://shop.billa.at/produkte/ja-natuerlich-eierspaetzle-00261892  | All three prices: 2.79
+- Excel Row 7259 | URL: https://shop.billa.at/produkte/goesser-bio-stoff-00742269  | All three prices: 1.35
+
+2) DataHut_AT_Dm_PriceExtractions_20261127.CSV
+-----------------------------------------------
+- Data count mismatch
+- Whitespace issue found in 1 record in the product_name column.
+Example:
+- Excel Row 321 | URL: https://www.dm.at/p/d/3153618/dmbio-kraeutertee-lose-brennnessel | Column: product_name
+
+3) DataHut_SI_Mercator_PriceExtractions_20261127.CSV
+-----------------------------------------------------
+- Data count mismatch
+
+4) DataHut_SI_Spar_PriceExtractions_20261127.CSV
+-------------------------------------------------
+- Data count mismatch
+Suspicious quantity/unit values found in 3 records. The grammage_quantity values appear to be in kilograms (0.062, 0.080, and 0.220), but the corresponding grammage_unit is recorded as g.
+
+Examples:
+- Excel Row 710 | URL: https://online.spar.si/p/nadomestek-kave-z-okusom-po-kakavu-calmrooty-62g-681408  | Quantity: 0.062 g
+- Excel Row 6659 | URL: https://online.spar.si/p/instant-ocvrti-riz-vegetarijanski-mama-80g-683913  | Quantity: 0.080 g
+- Excel Row 8540 | URL: https://online.spar.si/p/testenine-fusilli-feelingok-220g-679091  | Quantity: 0.220 g
+
+Promotion date values are missing in 2 records.
+
+Examples:
+- Excel Row 10214 | URL: https://online.spar.si/p/rogljicek-cokolada-midi-milka-50g-658743 
+- Excel Row 10215 | URL: https://online.spar.si/p/rogljicek-vanilija-midi-milka-50g-658742 
+
+5) DataHut_CH_Migros_FullDump_20261126.CSV
+-------------------------------------------
+- Data count mismatch
+site_shown_uom is incomplete in 1 record. The value is 0M, which appears to be an incomplete unit of measurement.
+- Excel Row 30953 | URL: https://www.migros.ch/de/product/747273800000 
+- breadcrumb missing for 599 rows
+Unescaped pipe (|) characters found in 43 records across 3 columns: product_description, preparationinstructions, and instructionforuse.
+Examples:
+- Excel Row 23193 | Column: product_description | URL: https://www.migros.ch/de/product/793410600000 
+- Excel Row 4369 | Column: preparationinstructions | URL: https://www.migros.ch/de/product/102700900000 
+- Excel Row 18443 | Column: instructionforuse | URL: https://www.migros.ch/de/product/511070500000 
+
+Double-space issue found in 1 record in the site_shown_uom column.
+Example:
+- Excel Row 9689 | Column: site_shown_uom | URL: https://www.migros.ch/de/product/120912100000 
+
+6) DataHut_CH_Lidl_FullDump_20261126.CSV
+------------------------------------------
+- Data count mismatch
+ Unescaped pipe (|) character found in 1 record in the product_description column.
+Example:
+- Excel Row 3358 | Column: product_description | URL: https://www.lidl.ch/p/de-CH/jamara-rc-fahrzeug-ferrari-f1-75-oracle-re 
+
+Double-space issues found in 143 records across 4 columns: product_name, producthierarchy_level3, breadcrumb, and product_description.
+Examples:
+- Excel Row 3728 | Columns: product_name, producthierarchy_level3, breadcrumb | URL: https://sortiment.lidl.ch/de/catalog/product/view/id/20869/s/mini-pizz 
+- Excel Row 2968 | Column: product_description | URL: https://www.lidl.ch/p/de-CH/nouvel-kombigeraet-3-in-1-fondue-raclette- 
+
+ price_was is missing in 3,258 records, although regular_price is available.
+Example:
+- Excel Row 4 | URL: https://sortiment.lidl.ch/de/catalog/product/view/id/11680/s/augenkont  | regular_price: 2.99 | price_was: Empty
+
+7) sedd_uae_2026_12.json
+--------------------------
+- Data count mismatch
+- Whitespace issue found in 1 record in the name field.
+Example:
+- Excel Row 14 | URL: https://eservices.sedd.ae/eservicesweb/license-transactions/search_license/main-inq-lic.xhtml?lang=en&filterTrdNameEn= | Field: name
+- broker_licenses data contains individual dictionaries
+
+
+
