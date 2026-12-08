@@ -1,0 +1,99 @@
+1) DataHut_SI_Mercator_PriceExtractions_20261207.CSV
+-----------------------------------------------------
+- Data count mismatch
+
+2) DataHut_DE_Action_FullDump_20261207.CSV
+-----------------------------------------
+- Data count mismatch
+- Whitespace issue found in 1 record in the special_information column.
+Example:
+- Excel Row 75 | URL: https://www.action.com/de-de/p/3221599/rotierende-autowaschburste/  | Column: special_information
+
+3) DataHut_AT_Action_FullDump_20261207.CSV
+--------------------------------------------
+- Data count mismatch
+Whitespace issue found in 1 record in the special_information column.
+Example:
+- Excel Row 47 | URL: https://www.action.com/de-at/p/3221599/rotierende-autowaschburste/ | Column: special_information
+
+4) DataHut_CH_Lidl_FullDump_20261207.CSV
+------------------------------------------
+- Data count mismatch
+- Double-space issues found in 168 records across 4 columns: product_name, producthierarchy_level3, breadcrumb, and product_description.
+Examples:
+- Excel Row 3805 | URL: https://sortiment.lidl.ch/de/catalog/product/view/id/20869/s/mini-pizz | Columns: product_name, producthierarchy_level3, breadcrumb
+- Excel Row 2999 | URL: https://www.lidl.ch/p/de-CH/terea/p10062887 | Column: product_description
+
+5) DataHut_AT_Spar_PriceExtractions_20261207.CSV
+-------------------------------------------------
+- Data count mismatch
+- Unescaped pipe (|) characters found in 19 records across 2 columns: product_name (10 records) and site_shown_uom (9 records).
+Examples:
+- Excel Row 8517 | URL: https://www.spar.at/produktwelt/isana-cleanser-aha-pha-peeling-125ml-p2020006024686  | Column: product_name | Value: Isana AHA | PHA Cleanser 125 ml
+- Excel Row 18537 | URL: https://www.spar.at/produktwelt/mehrzweckschrauben-4x40-150stk-p2020005763197  | Column: site_shown_uom | Value: BGS Mehrzweckschrauben | 4,0 x 40 mm | 150 Stück
+
+- Whitespace issue found in 1 record in the breadcrumb column.
+Example:
+- Excel Row 24636 | URL: https://www.spar.at/produktwelt/vorarlberg-milch-laendle-halbfettmilch-laenger-frisch-1-5-fett-p2020006312547  | Column: breadcrumb
+
+6) DataHut_AT_Dm_PriceExtractions_20261207.CSV
+------------------------------------------------
+
+
+7) bayut_bah_2026_12_02.json
+-----------------------------
+- Data count mismatch
+- Extra column and missing column:['agent_image_url']
+
+8) dari_ae_2026_12_02.json
+---------------------------
+- Data count mismatch
+- Whitespace issue found in 1 record in the company_employees field.
+Example:
+- Excel Row 277 | URL: https://www.dari.ae/en/app/directory/profession?id=35403 | Field: company_employees
+
+9) opensooq_bah_2026_12_02.json
+-------------------------------
+ - Whitespace issues found in 2 fields: broker_display_name and broker.
+Example:
+- Excel Row 129 | URL: https://bh.opensooq.com/en/search/290746650 | Fields: broker_display_name, broker
+
+10) nawy_egp_2026_12_02.json
+------------------------------
+- Data count mismatch
+
+11) bahrainfinder_bah_2026_12_02.json
+-------------------------------------
+- Data count mismatch
+- No vvalue fully furnished in furnished
+
+12) machinerytrader_2026_12_07.csv
+-----------------------------------
+- Missing columns: 40
+Extra columns: 16
+- Whitespace issues were found in 5 columns across 5 records.
+Examples:
+- Excel Row 407 | URL: https://www.machinerytrader.com/listing/for-sale/258408365/2023-volvo-ec250el-crawler-excavators  | Columns: company_name, contact_person
+- Excel Row 1888 | URL: https://www.machinerytrader.com/listing/for-sale/252599581/2017-international-hx-dump-trucks  | Column: StockNumber
+- Excel Row 2962 | URL: https://www.machinerytrader.com/listing/for-sale/187945287/2011-doosan-xp375-air-compressors  | Column: EngineMake
+- Excel Row 3220 | URL: https://www.machinerytrader.com/listing/for-sale/63037713/2019-prinoth-panther-t6-crawler-carriers  | Column: ProductConfiguration
+
+13) bayut_uae_2026_12_07.json
+-------------------------------
+- Data count mismatch
+- Whitespace issues found in 7 records across 7 fields: description, floorplan_type_identifier, broker_display_name, broker, location, title, and reference_number.
+Examples:
+- Excel Row 2 | URL: https://www.bayut.com/property/details-17423531.html  | Field: description
+- Excel Row 296 | URL: https://www.bayut.com/property/details-16598592.html  | Field: floorplan_type_identifier
+- Excel Row 3137 | URL: https://www.bayut.com/property/details-17426895.html  | Fields: broker_display_name, broker
+- Excel Row 4177 | URL: https://www.bayut.com/property/details-17420053.html  | Field: location
+- Excel Row 224167 | URL: https://www.bayut.com/property/details-7425793.html  | Field: title
+- Excel Row 248774 | URL: https://www.bayut.com/property/details-7647106.html  | Field: reference_number
+
+- Currency does not contain empty values
+- package type contains no value free
+
+14) data.json
+---------------
+- Data count mismatch
+- English names found in project_name_ar for 41 records. Examples: project numbers 2968 (99 Park Place) and 3338 (Olivo Park Residences By Evera).
